@@ -20,6 +20,14 @@ Para utilizar o template em um documento LaTeX, deve ser utilizada a classe **un
 
 Outras opções disponíveis para a classe `unisc` são listadas em [[Opções da classe]]
 
+## Contribuindo para o modelo
+
+Contribuições são sempre bem-vindas! Você pode ajudar:
+
+* Escrevendo documentação de como utilizar o LaTeX UNISC (falta bastante coisa!)
+* Utilizando nos seus trabalhos e [reportando problemas](https://github.com/eduardoweiland/latex-unisc/issues/new) encontrados
+* Corrigindo, atualizando e melhorando o modelo (ver a página [[Hacking]])
+
 ## Escrevendo uma Proposta de TCC
 
 ## Escrevendo um TCC
