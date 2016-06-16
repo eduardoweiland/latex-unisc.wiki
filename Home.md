@@ -18,7 +18,9 @@ Para utilizar o template em um documento LaTeX, deve ser utilizada a classe **un
 \documentclass[tc]{unisc}           % Para escrever um trabalho de conclusão (I ou II)
 ```
 
-Outras opções disponíveis para a classe `unisc` são listadas em [[Opções da classe]]
+Outras opções disponíveis para a classe `unisc` são listadas em [[Opções da classe]].
+
+Uma descrição mais completa de como utilizar o modelo pode ser encontrada em [[Escrevendo um documento]].
 
 ## Contribuindo para o modelo
 
