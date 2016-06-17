@@ -1,10 +1,10 @@
 # Escrevendo um documento
 
-Como todos os documentos LaTeX, trabalhos escritos com o modelo LaTeX UNISC devem começar com um preâmbulo e incluir o conteúdo do documento em seguida. O preâmbulo é uma parte importante do documento, onde são definidas as informações do trabalho, como título, autores, orientadores, nome do curso, entre outros. O documento é onde o conteúdo do trabalho é escrito, e deve seguir uma sequência correta para estar de acordo com o padrão.
+Como todos os documentos LaTeX, trabalhos escritos com o modelo LaTeX UNISC podem ser divididos em duas partes importantes: o preâmbulo e o conteúdo. O preâmbulo é onde são definidas as informações do trabalho, como título, autores, orientadores, nome do curso, entre outros. O conteúdo é onde o trabalho é escrito, e deve seguir uma sequência correta para estar de acordo com o padrão de formatação.
 
 ## Preâmbulo
 
-O preâmbulo de um documento LaTeX compreende tudo o que está acima do comando `\begin{document}` no arquivo principal. Um exemplo completo de preâmbulo é exibido abaixo.
+O preâmbulo de um documento LaTeX compreende tudo o que está acima do comando `\begin{document}` no arquivo principal. Um exemplo completo de preâmbulo utilizando o modelo LaTeX UNISC é exibido abaixo.
 
 ```tex
 \documentclass[tc]{unisc}
