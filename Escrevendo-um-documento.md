@@ -16,8 +16,6 @@ O preâmbulo de um documento LaTeX compreende tudo o que está acima do comando 
 \usepackage{graphicx}           % Para adicionar figuras
 \usepackage{float}              % Maior controle de objetos "float" (tabelas, figuras, etc.)
 
-\graphicspath{ {images/} }
-
 \title{Título do trabalho}
 
 \author{Sobrenome}{Nome}
@@ -57,12 +55,6 @@ Outros pacotes que são utilizados no documento podem ser incluídos logo depois
 \usepackage{float}              % Maior controle de objetos "float" (tabelas, figuras, etc.)
 ```
 
-Na sequência do exemplo apresentado, é utilizado o comando **\graphicspath** definido pelo pacote **graphicx**. Ele é utilizado para configurar um diretório utilizado para incluir imagens. Ou seja, em qualquer lugar do documento, ao adicionar uma figura, deve ser utilizado o caminho relativo ao diretório especificado nesse comando. Por exemplo, utilizando o parâmetro **images**, as imagens serão carregadas a partir dessa pasta.
-
-```tex
-\graphicspath{ {images/} }
-```
-
 ### Informações sobre o trabalho
 
 Ainda no preâmbulo, são definidas as informações do documento que está sendo escrito. A primeira informação necessária é o título do trabalho, por exemplo:
@@ -81,4 +73,4 @@ Na sequência, devem ser informados o autor principal do trabalho, o(s) orientad
 * `\reviewer[Título]{Sobrenome}{Nome}`: especifica um revisor
 * `\reviewerF[Título]{Sobrenome}{Nome}`: especifica uma revisora
 
-Nesses comandos, _Título_ deve ser a títulação do professor, por exemplo, Prof. Msc., Prof. Dra., etc.
+Nesses comandos, _Título_ deve ser a títulação do professor, por exemplo, Prof. Msc., Profa. Dra., etc. Os comandos terminados em **F** são utilizados para alterar o gênero dos rótulos para feminino. Por exemplo, `\advisor` irá exibir **Orientador**, enquanto que `\advisorF` irá exibir **Orientadora**.
