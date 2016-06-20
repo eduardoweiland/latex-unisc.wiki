@@ -49,3 +49,16 @@ O comando seguinte também é utilizado para incluir um pacote, nesse caso, o `b
 ```tex
 \usepackage[english,brazilian]{babel}
 ```
+
+Outros pacotes que são utilizados no documento podem ser incluídos logo depois. Por exemplo, pode ser adicionado o pacote **graphicx** para adicionar figuras e o pacote **float** para controlar o posicionamento dos elementos.
+
+```tex
+\usepackage{graphicx}           % Para adicionar figuras
+\usepackage{float}              % Maior controle de objetos "float" (tabelas, figuras, etc.)
+```
+
+Na sequência do exemplo apresentado, é utilizado o comando **\graphicspath** definido pelo pacote **graphicx**. Ele é utilizado para configurar um diretório utilizado para incluir imagens. Ou seja, em qualquer lugar do documento, ao adicionar uma figura, deve ser utilizado o caminho relativo ao diretório especificado nesse comando. Por exemplo, utilizando o parâmetro **images**, as imagens serão carregadas a partir dessa pasta.
+
+```tex
+\graphicspath{ {images/} }
+```
