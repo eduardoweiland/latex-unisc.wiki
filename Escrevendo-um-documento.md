@@ -62,3 +62,23 @@ Na sequência do exemplo apresentado, é utilizado o comando **\graphicspath** d
 ```tex
 \graphicspath{ {images/} }
 ```
+
+### Informações sobre o trabalho
+
+Ainda no preâmbulo, são definidas as informações do documento que está sendo escrito. A primeira informação necessária é o título do trabalho, por exemplo:
+
+```tex
+\title{Desenvolvimento de um modelo \LaTeX\ para escrita de documentos nos padrões da UNISC}
+```
+
+Na sequência, devem ser informados o autor principal do trabalho, o(s) orientador(es), coorientador(es) e avaliador(es). Para isso, existem alguns comandos específicos disponíveis:
+
+* `\author{Sobrenome}{Nome}`: especifica um autor principal do trabalho
+* `\advisor[Título]{Sobrenome}{Nome}`: especifica um orientador
+* `\advisorF[Título]{Sobrenome}{Nome}`: especifica uma orientadora
+* `\coadvisor[Título]{Sobrenome}{Nome}`: especifica um coorientador
+* `\coadvisorF[Título]{Sobrenome}{Nome}`: especifica uma coorientadora
+* `\reviewer[Título]{Sobrenome}{Nome}`: especifica um revisor
+* `\reviewerF[Título]{Sobrenome}{Nome}`: especifica uma revisora
+
+Nesses comandos, _Título_ deve ser a títulação do professor, por exemplo, Prof. Msc., Prof. Dra., etc.
