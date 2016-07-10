@@ -74,3 +74,18 @@ Na sequência, devem ser informados o autor principal do trabalho, o(s) orientad
 * `\reviewerF[Título]{Sobrenome}{Nome}`: especifica uma revisora
 
 Nesses comandos, _Título_ deve ser a títulação do professor, por exemplo, Prof. Msc., Profa. Dra., etc. Os comandos terminados em **F** são utilizados para alterar o gênero dos rótulos para feminino. Por exemplo, `\advisor` irá exibir **Orientador**, enquanto que `\advisorF` irá exibir **Orientadora**.
+
+Após a definição dos autores, orientadores e avaliadores, devem ser informadas as informações do curso e do departamento, utilizando os comandos exibidos abaixo:
+
+```tex
+\dept{Departamento de Computação}
+\course{Curso de Ciência da Computação}
+\degree{Bacharel em Ciência da Computação}
+```
+
+Em seguida, são informadas algumas informações básicas, como a cidade e a data de entrega do trabalho:
+
+```tex
+\location{Santa Cruz do Sul}{RS}
+\date{23}{junho}{2016}
+```
