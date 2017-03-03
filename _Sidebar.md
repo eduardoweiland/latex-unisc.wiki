@@ -1,5 +1,5 @@
 * [Introdução](Home)
- * [Instalação](Home#Instalação)
+ * [Instalação](Home#instalação)
  * [[Sugestão de organização]]
  * [[Escrevendo um documento]]
  * [[Opções da classe]]
@@ -8,6 +8,6 @@
 * Ambientes
  * ...
 * Contribua
- * [[Estrutura do projeto|Hacking]]
- * [[A classe `unisc.cls`|Hacking]]
+ * [[Arquitetura interna|Hacking#arquivos]]
+ * [[A classe `unisc.cls`|Hacking#tratamento das opções]]
  * [[Sobre o projeto|Histórico]]
