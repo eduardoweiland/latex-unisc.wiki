@@ -1,4 +1,4 @@
-* [Introdução](Home)
+* Introdução
  * [Instalação](Home#instalação)
  * [[Sugestão de organização]]
  * [[Escrevendo um documento]]
