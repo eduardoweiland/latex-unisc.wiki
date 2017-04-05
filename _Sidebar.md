@@ -7,7 +7,7 @@
   * ...
 * Ambientes
   * ...
-* Contribua
+* [[Contribua]]
   * [[Arquitetura interna|Hacking#arquivos]]
   * [[A classe `unisc.cls`|Hacking#tratamento das opções]]
   * [[Sobre o projeto|Histórico]]
