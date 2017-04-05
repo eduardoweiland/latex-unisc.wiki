@@ -18,6 +18,5 @@ Para utilizar o template em um documento LaTeX, deve ser utilizada a classe **un
 \documentclass[tc]{unisc}           % Para escrever um trabalho de conclusão (I ou II)
 ```
 
-Para adicionar as informações do trabalho, como título, autor e orientador, veja a página [[Escrevendo um documento]].
-
-Outras opções disponíveis para a classe `unisc` são listadas em [[Opções da classe]].
+* Para adicionar as informações do trabalho, como título, autor e orientador, veja a página [[Escrevendo um documento]]
+* Outras opções disponíveis para a classe `unisc` são listadas em [[Opções da classe]]
