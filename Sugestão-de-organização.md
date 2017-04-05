@@ -1,5 +1,10 @@
 Para manter o código LaTeX organizado e fácil de entender, é importante definir algum critério para organização do trabalho. Habitualmente, isso é feito utilizando-se arquivos separados para cada seção do documento. Abaixo, é apresentada uma sugestão de organização que pode ser utilizada. Trata-se apenas de uma sugestão, sendo possível modificá-la para melhor adequação ao seu trabalho.
 
+As únicas restrições para o correto funcionamento do modelo são:
+
+* **Os arquivos do modelo (unisc.cls e outros) devem ficar na raiz do projeto** (pasta principal)
+* **O arquivo .tex principal do trabalho também deve ficar na raiz do projeto** (outros arquivos .tex incluídos podem ficar em subdiretórios)
+
 ## Organização geral
 
 Recomenda-se que seja utilizado um diretório separado para cada trabalho desenvolvido. Por exemplo, para a escrita da proposta, do TCC I e do TCC II, utilizando o mesmo projeto, pode ser criado um diretório para cada um deles, como mostrado na figura. O arquivo **.tex** principal para cada trabalho deve ter o mesmo nome da pasta, para facilitar a identificação.
