@@ -9,7 +9,7 @@
   * [[Resumo]]
   * [[Listas]] (de ilustrações, tabelas, etc.)
   * [[Sumário]]
-  * [[Capítulos e subcapítulos]]
+  * [[Capítulos e seções]]
   * [[Referências]]
   * [[Glossário]]
   * [[Apêndices e anexos]]
