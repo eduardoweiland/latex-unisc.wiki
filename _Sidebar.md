@@ -3,8 +3,17 @@
   * [[Sugestão de organização]]
   * [[Escrevendo um documento]]
   * [[Opções da classe]]
-* Comandos
-  * ...
+* Estrutura do Trabalho
+  * [[Capa]]
+  * [[Folha de rosto]]
+  * [[Resumo]]
+  * [[Listas]] (de ilustrações, tabelas, etc.)
+  * [[Sumário]]
+  * [[Capítulos e subcapítulos]]
+  * [[Referências]]
+  * [[Glossário]]
+  * [[Apêndices e anexos]]
+  * [[Índice]]
 * Ambientes
   * ...
 * [[Contribua]]
