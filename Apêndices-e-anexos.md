@@ -2,7 +2,7 @@ Os apêndices e anexos são utilizados para acrescentar informações ao trabalh
 
 Os apêndices e anexos devem ser incluídos no final do trabalho, depois das referências.
 
-## Apêndice
+## Apêndices
 
 Para começar a incluir os apêndices, deve ser utilizado o comando `\appendix`. Com isso, todos os capítulos criados depois desse comando com `\chapter` serão considerados apêndices.
 
