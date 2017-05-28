@@ -4,8 +4,7 @@
   * [[Escrevendo um documento]]
   * [[Opções da classe]]
 * Estrutura do Trabalho
-  * [[Capa]]
-  * [[Folha de rosto]]
+  * [[Capa e Folha de rosto]]
   * [[Resumo]]
   * [[Listas]] (de ilustrações, tabelas, etc.)
   * [[Sumário]]
