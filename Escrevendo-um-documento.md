@@ -57,35 +57,4 @@ Outros pacotes que são utilizados no documento podem ser incluídos logo depois
 
 ### Informações sobre o trabalho
 
-Ainda no preâmbulo, são definidas as informações do documento que está sendo escrito. A primeira informação necessária é o título do trabalho, por exemplo:
-
-```tex
-\title{Desenvolvimento de um modelo \LaTeX\ para escrita de documentos nos padrões da UNISC}
-```
-
-Na sequência, devem ser informados o autor principal do trabalho, o(s) orientador(es), coorientador(es) e avaliador(es). Para isso, existem alguns comandos específicos disponíveis:
-
-* `\author{Sobrenome}{Nome}`: especifica um autor principal do trabalho
-* `\advisor[Título]{Sobrenome}{Nome}`: especifica um orientador
-* `\advisorF[Título]{Sobrenome}{Nome}`: especifica uma orientadora
-* `\coadvisor[Título]{Sobrenome}{Nome}`: especifica um coorientador
-* `\coadvisorF[Título]{Sobrenome}{Nome}`: especifica uma coorientadora
-* `\reviewer[Título]{Sobrenome}{Nome}`: especifica um revisor
-* `\reviewerF[Título]{Sobrenome}{Nome}`: especifica uma revisora
-
-Nesses comandos, _Título_ deve ser a títulação do professor, por exemplo, Prof. Msc., Profa. Dra., etc. Os comandos terminados em **F** são utilizados para alterar o gênero dos rótulos para feminino. Por exemplo, `\advisor` irá exibir **Orientador**, enquanto que `\advisorF` irá exibir **Orientadora**.
-
-Após a definição dos autores, orientadores e avaliadores, devem ser informadas as informações do curso e do departamento, utilizando os comandos exibidos abaixo:
-
-```tex
-\dept{Departamento de Computação}
-\course{Curso de Ciência da Computação}
-\degree{Bacharel em Ciência da Computação}
-```
-
-Em seguida, são informadas algumas informações básicas, como a cidade e a data de entrega do trabalho:
-
-```tex
-\location{Santa Cruz do Sul}{RS}
-\date{23}{junho}{2016}
-```
+Ver [[Capa e Folha de rosto]].
