@@ -82,6 +82,10 @@ Para incluir a capa no TCC, depois de ter todas as informações configuradas no
 \makecapa
 ```
 
+Exemplo de capa gerada pelo modelo:
+
+> ![Exemplo de capa](https://cloud.githubusercontent.com/assets/1799015/26533251/d8e96ab4-43ec-11e7-9d77-2c1897aa8e07.png)
+
 ## Folha de rosto
 
 A folha de rosto, que serve como capa na proposta de TCC, pode ser incluída no trabalho com o comando:
@@ -89,3 +93,11 @@ A folha de rosto, que serve como capa na proposta de TCC, pode ser incluída no 
 ```tex
 \maketitle
 ```
+
+Exemplo de folha de rosto de trabalho de conclusão de curso:
+
+> ![Exemplo de folha de rosto de TCC](https://cloud.githubusercontent.com/assets/1799015/26533253/d92adb5c-43ec-11e7-8eab-43b8123685f2.png)
+
+Exemplo de folha de rosto de proposta de TCC:
+
+> ![Exemplo de folha de rosto de proposta de TCC](https://cloud.githubusercontent.com/assets/1799015/26533252/d924fdd6-43ec-11e7-9c36-7f0a302972a8.png)
